@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .example-container {
+    background-color: lightgrey;
+    width: 300px;
+    border: 15px solid green;
+    padding: 50px;
+    margin: 20px;
+  }
+
+  div {
+  width: 320px;
+  height: 50px;
+  padding: 10px;
+  border: 5px solid gray;
+  margin: 0;
+}
+
+p {
+  border: 2px solid black;
+  outline: #4CAF50 solid 10px;
+  margin: auto;  
+  padding: 20px;
+  text-align: center;
+}
+
+.m-box {
+  border: 1px solid black; 
+  padding: 5px;
+  margin: 20px 0; 
+}
+
+.ex1 {
+  outline-style: solid;
+  outline-color: red;
+  outline-width: 5px;
+}
+
+.ex2 {
+  outline-style: dotted;
+  outline-color: blue;
+  outline-width: 5px;
+}
+
+.ex3 {
+  outline-style: outset;
+  outline-color: green;
+  outline-width: 5px;
+}
+
+.ex4 {
+  outline-style: solid;
+  outline-color: black;
+  outline-width: 5px;
+}
+
+
+.n-rct {
+  padding: 5px;
+  margin: 20px 0; 
+}
+
+.ex5 {outline: dashed;}
+.ex6 {outline: dotted red;}
+.ex7 {outline: 7px solid yellow;}
+.ex8 {outline: thick ridge pink;}
+
+.t-oop {
+  margin: 30px;
+  padding: 5px;
+  border: 1px solid black;
+  outline: 3px solid red;
+  outline-offset: 15px;
+  margin: 20px;
+}
+
+.t1-oop {
+margin: 30px;
+padding: 5px;
+background:yellow;
+border: 1px solid black;
+outline: 3px solid red;
+outline-offset: 15px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="example-container">
+  This text is the content of the box. We have added a 50px padding, 20px margin and a 15px green border.
+</div>
+
+<h1>Calculate the total width:</h1>
+
+<img src="img_Klematis.jpg" width="350" height="263" alt="Klematis">
+<div>The picture above is 350px wide. 
+  The total width of this element is also 350px. 
+  The total height of this element is 80px.</div>
+
+  <h2>CSS Outline</h2>
+<p>This element has a 2px black border and a green outline with a width of 10px.</p>
+
+<h3>The outline-color Property</h3>
+
+<p class="m-box ex1">A solid red outline.</p>
+<p class="m-box ex2">A dotted blue outline.</p>
+<p class="m-box ex3">An outset green outline.</p>
+<p class="m-box ex4">A solid invert outline.</p>
+
+<h4>The outline shorthand Property</h4>
+
+<p class="n-rct ex5">A dashed outline.</p>
+<p class="n-rct ex6">A dotted red outline.</p>
+<p class="n-rct ex7">A 7px solid yellow outline.</p>
+<p class="n-rct ex8">A thick ridge pink outline.</p>
+
+<h3>The outline-offset Property</h3>
+
+<p class="t-oop">This paragraph has a black border and a red outline 15px outside the border edge.</p>
+
+<h3>The outline-offset Property</h3>
+
+<p class="t1-oop">This paragraph has a black border and a red outline 15px outside the border edge.</p>
+
+</body>
+</html>
